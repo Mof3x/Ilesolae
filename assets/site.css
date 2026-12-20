@@ -400,7 +400,7 @@ footer .sq { font-size: 18px; opacity: .6; margin: 0; }
   position: relative;
   min-height: 100svh;
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: 1fr auto auto;
   justify-items: center;
   padding: clamp(84px, 9svh, 110px) clamp(12px, 3vw, 40px) clamp(16px, 3svh, 36px);
 }
@@ -417,7 +417,7 @@ footer .sq { font-size: 18px; opacity: .6; margin: 0; }
 .art {
   position: relative; z-index: 1;
   align-self: center;
-  width: min(78vw, 62svh, 760px);
+  width: min(78vw, 52svh, 680px);
 }
 .friends {
   width: 100%; height: auto;
@@ -457,9 +457,9 @@ footer .sq { font-size: 18px; opacity: .6; margin: 0; }
 
 .p-title {
   position: relative; z-index: 1;
-  margin: clamp(30px, 6svh, 70px) 0 0;
+  margin: clamp(26px, 5svh, 60px) 0 0;
   font-family: var(--mono);
-  font-size: clamp(46px, min(11vw, 12svh), 150px);
+  font-size: clamp(46px, min(10vw, 10svh), 130px);
   line-height: 1; letter-spacing: -.02em; white-space: nowrap;
   transform: scaleY(1.18);
 }
@@ -504,7 +504,7 @@ a.invoke { display: inline-block; text-decoration: none; }
 }
 
 /* home page: festival date under the hero */
-.hero .kicker { font-family: var(--sans); font-weight: 700; letter-spacing: -.04em; font-size: clamp(26px, 3.4vw, 38px); margin: 18px 0 0; }
+.hero .kicker { font-family: var(--sans); font-weight: 700; letter-spacing: -.04em; font-size: clamp(24px, 2.8vw, 34px); margin: 18px 0 0; }
 
 
 /* instagram */
@@ -513,3 +513,16 @@ a.invoke { display: inline-block; text-decoration: none; }
 .share .insta { margin-top: 28px; font-size: clamp(22px, 2.6vw, 28px); }
 footer .sq a { text-decoration: none; }
 footer .sq a:hover { text-shadow: 0 0 10px var(--glow); }
+
+/* tickets: the main call to action */
+.btn.big { font-size: 27px; padding: 16px 8px; }
+.nav a.tickets-link { opacity: 1; text-shadow: 0 0 10px var(--glow); }
+.p-tickets { position: relative; z-index: 1; margin-top: clamp(14px, 2.4svh, 28px); }
+.fact a { text-decoration: none; border-bottom: 1px solid rgba(255,244,220,.5); }
+.fact a:hover { border-color: var(--cream); }
+@media (max-width: 560px) { .nav ul { gap: 14px; } .nav a.link { font-size: 19px; } }
+
+/* home hero: the festival characters instead of the logo */
+.hero-art { display: block; width: min(420px, 70vw, 40svh); margin: 0 auto; }
+.hero-art .friends { width: 100%; height: auto; }
+.hero h1 { font-size: clamp(40px, 7vw, 80px); margin-top: 22px; }
