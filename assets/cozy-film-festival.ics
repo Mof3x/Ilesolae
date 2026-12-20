@@ -1,12 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Ile Solae//Cosy Film Festival//EN
+PRODID:-//Ile Solae//Cozy Film Festival//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:cosy-film-festival-2027@ilesolae.org
+UID:cozy-film-festival-2027@ilesolae.org
 DTSTAMP:20261220T000000Z
 DTSTART:20270114T180000
-SUMMARY:Cosy Film Festival — Reel House Film × Ilè Solae
+SUMMARY:Cozy Film Festival — Reel House Film × Ilè Solae
 DESCRIPTION:From 6pm. Tickets: https://www.eventbrite.co.uk/e/cozy-film-festival-tickets-2007430528750
 URL:https://ilesolae.org/festival.html
 END:VEVENT
