@@ -15,10 +15,10 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="theme-color" content="#2a1a3d">
-<link rel="stylesheet" href="assets/site.css?v=6">
+<meta name="theme-color" content="#2f2024">
+<link rel="stylesheet" href="assets/site.css?v=7">
 </head>
-<body>
+<body class="fest-page">
 
 <!-- Logo pieces (same on every page) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -58,46 +58,44 @@
   </ul>
 </nav>
 
-<main class="oc fest">
+<main class="fest">
   <h1 class="visually-hidden">Cosy Film Festival — 14th January 2027, from 6pm — Reel House Film with Ilè Solae</h1>
 
-  <div class="curtain" data-text="Cosy Film Festival" aria-hidden="true">
-    <div class="curtain-col"><div class="track"></div></div>
-    <div class="curtain-col"><div class="track"></div></div>
-  </div>
+  <!-- the poster, as the page -->
+  <section class="poster" aria-label="Cosy Film Festival poster">
+    <div class="curtain" data-text="Cosy Film Festival" aria-hidden="true">
+      <div class="curtain-col"><div class="track"></div></div>
+      <div class="curtain-col"><div class="track"></div></div>
+      <div class="curtain-col"><div class="track"></div></div>
+    </div>
 
-  <span class="margin-text" aria-hidden="true">( cosy film festival · fourteenth of january · twenty twenty-seven )</span>
-  <span class="margin-text r" aria-hidden="true">( reel house film · ilè solae )</span>
+    <div class="art">
+      <picture>
+        <source srcset="assets/festival-friends.webp" type="image/webp">
+        <img class="friends" src="assets/festival-friends.png" width="1000" height="1047" alt="Three cosy characters curled up together among cushions, with a little film projector above them.">
+      </picture>
 
-  <div class="oc-stage">
-    <div class="fest-grid">
-      <a class="poster-frame" href="assets/festival-poster.jpg" target="_blank" rel="noopener" aria-label="Open the Cosy Film Festival poster">
-        <img src="assets/festival-poster.jpg" width="1280" height="1600" alt="Cosy Film Festival poster: three cosy characters curled up with cushions and a film projector. 14th Jan. 2027, Reel House Film, (Ilè Solae*).">
-      </a>
+      <p class="p-date glow-text">14th<br><span class="i1">Jan.</span><br><span class="i2">2027</span><span class="p-time">from 6pm</span></p>
 
-      <div class="fest-notes glow-text">
-        <div class="fn">
-          <span class="numeral">(i)</span>
-          <p class="date">14th<br><span class="i1">Jan.</span><br><span class="i2">2027</span></p>
-          <p class="time sq">from 6pm</p>
-        </div>
-        <div class="fn">
-          <span class="numeral">(ii)</span>
-          <p class="hosts"><span class="rh">Reel House Film <img class="rh-icon" src="assets/reel-house.svg" alt="" width="28" height="28"></span>
-          <span class="wm">(Ilè Solae<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg>)</span></p>
-        </div>
-        <div class="fn soon">
-          <span class="numeral">(iii)</span>
-          <span>venue &amp; tickets</span>
-          <span class="i3">announced soon</span>
-        </div>
-      </div>
+      <p class="p-hosts glow-text">
+        <span class="rh">Reel House Film <img class="rh-icon" src="assets/reel-house.svg" alt="" width="28" height="28"></span>
+        <span class="wm">(Ilè Solae<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg>)</span>
+      </p>
+    </div>
+
+    <p class="p-title glow-text" aria-hidden="true">Cosy Film festival</p>
+  </section>
+
+  <section class="fest-more">
+    <div class="fest-facts glow-text">
+      <div class="fact"><span class="numeral">(i)</span><span>14th January 2027</span><span class="ind">from 6pm</span></div>
+      <div class="fact"><span class="numeral">(ii)</span><span>venue &amp; tickets</span><span class="ind">announced soon</span></div>
     </div>
 
     <div class="summons">
       <a class="invoke" href="assets/cosy-film-festival.ics" download>(save the date<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg>)</a>
       <div class="aside-links sq">
-        <a href="index.html#contact">ask us something</a> &nbsp;·&nbsp; <a href="assets/festival-poster.jpg" target="_blank" rel="noopener">see the poster</a>
+        <a href="index.html#contact">ask us something</a> &nbsp;·&nbsp; <a href="assets/festival-poster.jpg" target="_blank" rel="noopener">download the poster</a>
       </div>
     </div>
 
@@ -110,15 +108,16 @@
         <li><a href="assets/festival-story-title.jpg" target="_blank" rel="noopener"><img src="assets/festival-story-title.jpg" width="900" height="1600" loading="lazy" alt="Story card: Cosy Film Festival"></a></li>
         <li><a href="assets/festival-story-friends.jpg" target="_blank" rel="noopener"><img src="assets/festival-story-friends.jpg" width="900" height="1600" loading="lazy" alt="Story card: the cosy characters"></a></li>
       </ul>
+      <a class="insta sqi" href="https://instagram.com/ilesolae" target="_blank" rel="noopener">tag us on instagram — @ilesolae</a>
     </section>
-  </div>
+  </section>
 </main>
 
 <footer>
   <p class="wm glow-text" aria-label="Ilè Solae">(Ilè Solae<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg>)</p>
-  <p class="sq">admin@ilesolae.org · © <span id="yr">2026</span></p>
+  <p class="sq"><a href="mailto:admin@ilesolae.org">admin@ilesolae.org</a> · <a href="https://instagram.com/ilesolae" target="_blank" rel="noopener">instagram @ilesolae</a> · © <span id="yr">2026</span></p>
 </footer>
 
-<script src="assets/site.js?v=6"></script>
+<script src="assets/site.js?v=7"></script>
 </body>
 </html>
