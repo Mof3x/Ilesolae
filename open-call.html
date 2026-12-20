@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Call · Ilè Solae</title>
-<meta name="description" content="Ilè Solae open call for Black filmmakers. Films from 30 seconds to 30 minutes. Apply by 22nd November, screening early December.">
+<meta name="description" content="The Ilè Solae open call for Black filmmakers is now closed. Thank you to everyone who sent a film. Next: Cosy Film Festival, 14th January 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Xanh+Mono&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#2a1a3d">
-<link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/site.css?v=6">
 </head>
 <body>
 
@@ -49,13 +49,13 @@
     <span class="wm">Ilè Solae<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg></span>
   </a>
   <ul>
-    <li><a class="link" href="open-call.html" aria-current="page"><span class="sqi">open call</span></a></li>
+    <li><a class="link" href="festival.html"><span class="sqi">festival</span></a></li>
     <li><a class="link" href="index.html#contact"><span class="sqi">contact</span></a></li>
   </ul>
 </nav>
 
 <main class="oc">
-  <h1 class="visually-hidden">Open Call — Ilè Solae</h1>
+  <h1 class="visually-hidden">Open Call (now closed) — Ilè Solae</h1>
 
   <div class="curtain" aria-hidden="true">
     <div class="curtain-col"><div class="track"></div></div>
@@ -64,7 +64,7 @@
     <div class="curtain-col"><div class="track"></div></div>
   </div>
 
-  <span class="margin-text" aria-hidden="true">( an open call · for black film makers · winter )</span>
+  <span class="margin-text" aria-hidden="true">( an open call · for black film makers · closed )</span>
   <span class="margin-text r" aria-hidden="true">( thirty seconds · thirty minutes · a screening )</span>
 
   <div class="oc-stage">
@@ -88,21 +88,21 @@
       </div>
       <div class="note right sq">
         <span class="numeral">(ii)</span>
-        <span>Apply by 22nd</span>
-        <span class="i3">of november</span>
-        <span class="gap">screening early</span>
-        <span class="i3">december</span>
+        <span>Now closed</span>
+        <span class="i3">thank you</span>
+        <span class="gap">for every film</span>
+        <span class="i3">you sent us</span>
       </div>
     </div>
 
     <div class="summons">
       <div class="mail glow-text sq">
         <span class="numeral">(iii)</span>
-        email @<br><a href="mailto:admin@ilesolae.org">admin@ilesolae.org</a>
+        next — 14th jan. 2027, 6pm
       </div>
-      <button class="invoke" type="button" data-open-submit>(submit your film<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg>)</button>
+      <a class="invoke" href="festival.html">(cosy film festival<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg>) →</a>
       <div class="aside-links sq">
-        <a href="index.html#contact">ask us something</a> &nbsp;·&nbsp; <a href="assets/open-call-poster.jpg" target="_blank" rel="noopener">see the poster</a>
+        <a href="index.html#contact">ask us something</a> &nbsp;·&nbsp; <a href="assets/open-call-poster.jpg" target="_blank" rel="noopener">see the open call poster</a>
       </div>
     </div>
   </div>
@@ -113,55 +113,7 @@
   <p class="sq">admin@ilesolae.org · © <span id="yr">2026</span></p>
 </footer>
 
-<!-- Submission + send dialog -->
-<dialog id="dlg" aria-labelledby="dlg-title">
-  <div class="dlg">
-    <div class="dlg-head">
-      <h3 id="dlg-title" class="wm glow-text">(submit your film<svg class="ast" viewBox="-52 -52 104 104" aria-hidden="true"><use href="#ast-bold"/></svg>)</h3>
-      <button class="close" type="button" data-close><span class="sqi">(close)</span></button>
-    </div>
 
-    <div class="panel" id="panelForm">
-      <p class="hint sq">Black filmmakers · 30 seconds – 30 minutes · by 22nd November</p>
-      <form id="submitForm">
-        <div class="hp" aria-hidden="true" style="display:none"><input name="website" tabindex="-1" autocomplete="off"></div>
-        <div class="row">
-          <label><span class="sqi">Your name</span><input name="name" autocomplete="name" required></label>
-          <label><span class="sqi">Email</span><input name="email" type="email" autocomplete="email" required></label>
-        </div>
-        <div class="row">
-          <label><span class="sqi">Film title</span><input name="title" required></label>
-          <label><span class="sqi">Running time</span><input name="runtime" placeholder="e.g. 12 min" required></label>
-        </div>
-        <label><span class="sqi">Link to watch</span><input name="link" type="url" placeholder="https://vimeo.com/…" required></label>
-        <label><span class="sqi">A few words about you &amp; the film</span><textarea name="about" required></textarea></label>
-        <div class="form-foot">
-          <button class="btn solid" type="submit"><span class="sqi">Continue</span></button>
-          <div><span class="sq">Share a link (Vimeo, YouTube, Drive…) — password too, if it has one.</span></div>
-        </div>
-      </form>
-    </div>
-
-    <div class="panel" id="panelSend" hidden>
-      <p class="hint sq" id="sendHint">Choose how to send it to admin@ilesolae.org — your message is already written.</p>
-      <div class="ways">
-        <a class="btn solid" id="viaGmail" target="_blank" rel="noopener"><span class="sqi">Send with Gmail</span></a>
-        <a class="btn solid" id="viaOutlook" target="_blank" rel="noopener"><span class="sqi">Send with Outlook</span></a>
-        <a class="btn" id="viaApp"><span class="sqi">Use my email app</span></a>
-        <button class="btn" type="button" id="viaCopy"><span class="sqi">Copy it instead</span></button>
-      </div>
-      <p class="hint sq" id="copyNote" style="min-height:1.4em;margin:0"></p>
-      <button class="close" type="button" id="backBtn" style="margin-top:6px"><span class="sqi">← back</span></button>
-    </div>
-
-    <div class="panel center" id="panelDone" hidden>
-      <svg class="done-mark glow" viewBox="-52 -52 104 104" fill="currentColor" aria-hidden="true"><use href="#petal-ast"/></svg>
-      <p class="sq" style="margin:0 0 20px">Received — thank you. We’ll be in touch.</p>
-      <button class="btn" type="button" data-close><span class="sqi">close</span></button>
-    </div>
-  </div>
-</dialog>
-
-<script src="assets/site.js?v=5"></script>
+<script src="assets/site.js?v=6"></script>
 </body>
 </html>

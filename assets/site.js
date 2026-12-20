@@ -7,10 +7,12 @@ var TO = "admin@ilesolae.org";
 (function () {
   function $(id) { return document.getElementById(id); }
 
-  // ---- Open Call curtain (text repeated twice so the drift loops seamlessly)
+  // ---- curtain of repeated words ("Open Call", "Cosy Film Festival"…) (text repeated twice so the drift loops seamlessly)
+  var curtain = document.querySelector('.curtain');
+  var curtainText = (curtain && curtain.getAttribute('data-text')) || 'Open Call';
   document.querySelectorAll('.curtain .track').forEach(function (t) {
     var html = '';
-    for (var i = 0; i < 60; i++) html += '<span>Open Call</span>';
+    for (var i = 0; i < 60; i++) html += '<span>' + curtainText + '</span>';
     t.innerHTML = html;
   });
 
@@ -22,7 +24,7 @@ var TO = "admin@ilesolae.org";
     cols.forEach(function (c) { c.style.fontSize = ''; });
     var col = cols[0], cs = getComputedStyle(col);
     var probe = document.createElement('span');
-    probe.textContent = 'Open Call';
+    probe.textContent = curtainText;
     probe.style.cssText = 'position:absolute;visibility:hidden;display:inline-block;white-space:nowrap';
     col.appendChild(probe);
     var room = col.clientWidth - parseFloat(cs.paddingLeft) * 2;   // same gap on both sides
@@ -64,7 +66,7 @@ var TO = "admin@ilesolae.org";
   function show(id) {
     panels.forEach(function (p) { var el = $(p); if (el) el.hidden = p !== id; });
     $('copyNote').textContent = '';
-    $('backBtn').hidden = !cameFromForm;
+    if ($('backBtn')) $('backBtn').hidden = !cameFromForm;
     requestAnimationFrame(fitSqueezed);
   }
   function open(id) {
@@ -82,7 +84,7 @@ var TO = "admin@ilesolae.org";
   dlg.addEventListener('click', function (e) {
     if (e.target === dlg || e.target.closest('[data-close]')) dlg.close();
   });
-  $('backBtn').addEventListener('click', function () { show('panelForm'); });
+  if ($('backBtn')) $('backBtn').addEventListener('click', function () { show('panelForm'); });
 
   function prepare(subject, body, data) {
     pending = { subject: subject, body: body, data: data };
