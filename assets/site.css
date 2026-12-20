@@ -526,3 +526,9 @@ footer .sq a:hover { text-shadow: 0 0 10px var(--glow); }
 .hero-art { display: block; width: min(420px, 70vw, 40svh); margin: 0 auto; }
 .hero-art .friends { width: 100%; height: auto; }
 .hero h1 { font-size: clamp(40px, 7vw, 80px); margin-top: 22px; }
+
+/* festival: shout out the team */
+.team { margin-top: clamp(80px, 10vw, 130px); text-align: center; }
+.team h2 { font-size: clamp(36px, 5vw, 60px); line-height: 1; font-weight: 400; margin: 0 0 12px; }
+.team > .sq { font-size: 19px; opacity: .7; margin: 0 0 32px; }
+.team img { width: min(560px, 100%); margin: 0 auto; border-radius: var(--r-md); box-shadow: 0 0 30px rgba(255,200,130,.2), 0 30px 80px rgba(0,0,0,.4); }
