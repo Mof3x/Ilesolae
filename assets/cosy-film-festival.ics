@@ -5,10 +5,9 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:cosy-film-festival-2027@ilesolae.org
 DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTART:20270114T180000
 SUMMARY:Cosy Film Festival — Reel House Film × Ilè Solae
-DESCRIPTION:Venue and tickets announced soon. https://ilesolae.org/festival.html
+DESCRIPTION:From 6pm. Venue and tickets announced soon. https://ilesolae.org/festival.html
 URL:https://ilesolae.org/festival.html
 END:VEVENT
 END:VCALENDAR
