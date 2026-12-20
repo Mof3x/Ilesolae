@@ -7,7 +7,7 @@ var TO = "admin@ilesolae.org";
 (function () {
   function $(id) { return document.getElementById(id); }
 
-  // ---- curtain of repeated words ("Open Call", "Cosy Film Festival"…) (text repeated twice so the drift loops seamlessly)
+  // ---- curtain of repeated words ("Open Call", "Cozy Film Festival"…) (text repeated twice so the drift loops seamlessly)
   var curtain = document.querySelector('.curtain');
   var curtainText = (curtain && curtain.getAttribute('data-text')) || 'Open Call';
   document.querySelectorAll('.curtain .track').forEach(function (t) {
