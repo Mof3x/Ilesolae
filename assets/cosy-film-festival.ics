@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ile Solae//Cosy Film Festival//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cosy-film-festival-2027@ilesolae.org
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cosy Film Festival — Reel House Film × Ilè Solae
+DESCRIPTION:Venue and tickets announced soon. https://ilesolae.org/festival.html
+URL:https://ilesolae.org/festival.html
+END:VEVENT
+END:VCALENDAR

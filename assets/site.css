@@ -375,3 +375,71 @@ footer .sq { font-size: 18px; opacity: .6; margin: 0; }
 /* spam trap: hidden from people, bots fill it in */
 .hp { display: none !important; }
 .btn:disabled { opacity: .65; cursor: progress; }
+
+/* ======================================================================
+   FESTIVAL PAGE — Cosy Film Festival
+   ====================================================================== */
+.fest .curtain { --cols: 2; }
+.fest .curtain { height: clamp(300px, 46svh, 620px); }
+.fest .oc-stage { padding-top: clamp(150px, 34svh, 420px); }
+.fest-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 80px);
+  align-items: center;
+}
+.poster-frame {
+  display: block;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  transform: rotate(-2deg);
+  box-shadow: 0 0 30px var(--glow-soft), 0 0 90px rgba(255,200,130,.25), 0 30px 80px rgba(0,0,0,.45);
+  transition: transform .5s, box-shadow .5s;
+}
+.poster-frame:hover, .poster-frame:focus-visible {
+  outline: none;
+  transform: rotate(0deg) scale(1.015);
+  box-shadow: 0 0 40px var(--glow), 0 0 120px var(--glow-soft), 0 30px 80px rgba(0,0,0,.45);
+}
+.fest-notes { display: grid; gap: clamp(30px, 4vw, 48px); align-self: end; }
+.fest-notes p { margin: 0; }
+.fest-notes .date {
+  font-family: var(--sans); font-weight: 700;
+  font-size: clamp(56px, 6.6vw, 92px);
+  line-height: .9; letter-spacing: -.05em;
+}
+.fest-notes .date .i1 { padding-left: .1em; }
+.fest-notes .date .i2 { padding-left: .9em; }
+.fest-notes .hosts { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.15; }
+.fest-notes .hosts > span { display: block; }
+.fest-notes .rh { font-family: var(--sans); letter-spacing: -.05em; }
+.rh-icon { display: inline-block; width: .8em; height: .8em; vertical-align: -.05em; margin-left: .15em; filter: drop-shadow(0 0 6px var(--glow)); }
+.fest-notes .hosts .wm { padding-left: .6em; }
+.fest-notes .numeral { font-family: var(--mono); font-size: 17px; }
+.fest-notes .soon { font-size: clamp(26px, 3vw, 38px); line-height: 1.05; }
+.fest-notes .soon span:not(.numeral) { display: block; }
+.fest-notes .soon .i3 { padding-left: 2.4em; }
+a.invoke { display: inline-block; text-decoration: none; }
+
+.share { margin-top: clamp(80px, 10vw, 130px); text-align: center; }
+.share h2 { font-size: clamp(36px, 5vw, 60px); line-height: 1; font-weight: 400; margin: 0 0 12px; }
+.share > .sq { font-size: 19px; opacity: .7; margin: 0 0 32px; }
+.cards {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 2vw, 24px);
+}
+.cards a { display: block; border-radius: var(--r-md); overflow: hidden; box-shadow: 0 0 18px rgba(255,200,130,.18); transition: transform .3s, box-shadow .3s; }
+.cards a:hover, .cards a:focus-visible { outline: none; transform: translateY(-6px); box-shadow: 0 0 30px var(--glow-soft); }
+
+/* home page: festival date under the hero */
+.hero .kicker { font-family: var(--sans); font-weight: 700; letter-spacing: -.04em; font-size: clamp(26px, 3.4vw, 38px); margin: 18px 0 0; }
+
+
+@media (max-width: 860px) {
+  .fest-grid { grid-template-columns: 1fr; }
+  .poster-frame { max-width: 460px; margin: 0 auto; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .fest .curtain { --cols: 1; }
+}
